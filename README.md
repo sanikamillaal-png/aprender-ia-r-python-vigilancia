@@ -8,15 +8,16 @@ Plataforma de estudo gratuita para residentes, profissionais da saúde e estudan
 
 | Aba | Conteúdo |
 |---|---|
-| Aprender IA | O que é IA, como a máquina aprende, LLMs, prompts, alucinação e RAG, IA no governo, IA e clima, agentes |
+| IA | O que é IA, como a máquina aprende, LLMs, prompts, alucinação e RAG, IA no governo, IA e clima, agentes |
 | IA segura e ética | LGPD, anonimização, o que pode ou não ser enviado a uma IA, viés, transparência, checklist |
-| Aprender R | Instalação, objetos, dplyr, limpeza, datas, joins, dados faltantes, ggplot2, exportação |
-| Aprender Python | Instalação, tipos, estruturas, funções, classes, Pandas e NumPy, Statsmodels, Streamlit |
+| R | Instalação, RStudio, projetos, importação, dplyr, pivot, limpeza, joins, gráficos, datas e semana epidemiológica, curva epidêmica com o SIVEP, projeto integrado de sífilis gestacional, erros comuns |
+| Python | Instalação, tipos, estruturas, funções, classes, Pandas e NumPy, Statsmodels, Streamlit |
 | Epidemiologia | Sistemas de informação (SINAN, SIM, SINASC...), extração de dados, qualidade, curva epidêmica, gráficos, taxas, testes estatísticos e pacotes essenciais em R e Python |
+| Mapas | Limites oficiais com geobr, objetos sf, join com dados do SINAN/SIVEP, mapas de incidência, mapas do DF por RA, mapas interativos com leaflet e publicação segura |
 | Painéis Shiny | Estrutura, reatividade, layout, publicação no Shiny Server e login com senha |
 | Automações | Scripts que rodam sozinhos, cron, Agendador do Windows, avisos por e-mail |
 | Cursos grátis | Cursos gratuitos com certificado de IA, R, Python e análise de dados |
-| Quiz | Mais de 120 questões com correção na hora |
+| Quiz | Mais de 130 questões com correção na hora |
 | Referências | Todos os materiais usados |
 
 Cada aula traz: **conceito, analogia, exemplo com código, erro comum, resumo em 3 pontos e fonte**.
